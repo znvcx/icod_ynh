@@ -1,0 +1,4 @@
+- Le domaine doit avoir un **certificat HTTPS** valide : sans lui, le navigateur refuse de chiffrer.
+- Choisis une adresse que tu garderas : elle figure sur les cartes imprimées de tes proches.
+- L'application reste ouverte aux visiteurs, pour que tes proches puissent ouvrir leurs enveloppes sans compte YunoHost.
+- Chaque membre ajoute sa propre clé d'envoi (Mailgun, SMTP, ntfy…) après l'installation.

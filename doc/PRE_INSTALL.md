@@ -1,0 +1,4 @@
+- The domain needs a valid **HTTPS certificate**: without one, the browser refuses to encrypt.
+- Choose an address you will keep: it is printed on your loved ones' cards.
+- The app stays open to visitors, so that your loved ones can open their envelopes without a YunoHost account.
+- Each member adds their own sending key (Mailgun, SMTP, ntfy…) after installation.
