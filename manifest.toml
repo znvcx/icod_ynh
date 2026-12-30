@@ -7,7 +7,7 @@ name = "ICOD"
 description.en = "Encrypted dead man's switch: your loved ones get your instructions if you stop responding"
 description.fr = "Veilleur numérique chiffré : tes proches reçoivent tes instructions si tu ne réponds plus"
 
-version = "0.1.5~ynh1"
+version = "0.1.6~ynh1"
 
 maintainers = ["znvcx"]
 
@@ -44,8 +44,8 @@ ram.runtime = "150M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/znvcx/icod/archive/refs/tags/v0.1.5.tar.gz"
-    sha256 = "cf6c4d88703162c10649a033789405878d69a72067423e840fab659d5a9ffc23"
+    url = "https://github.com/znvcx/icod/archive/refs/tags/v0.1.6.tar.gz"
+    sha256 = "2250cd0b698b86b39e7b0dec92351a6f7f3cde08b6413bf3058f205bed85d4a8"
     autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
